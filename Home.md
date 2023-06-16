@@ -10,3 +10,9 @@ Aqui é suposto encontrar-se o treino de como escrever uma página Wiki
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
+
+Como adicionar um video
+<div align="left">
+<a href ="link do video">
+<img src= "link da imagem">
+</a>
